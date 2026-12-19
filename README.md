@@ -4,7 +4,6 @@ A comprehensive, interactive Bash script for managing Linux system users and gro
 
 ## Features
 
-*(Adjust this list to match the exact options in your script)*
 
 * **User Management:** Create, modify, lock/unlock, and delete user accounts.
 * **Group Management:** Create groups, delete groups, and add or remove users from supplementary groups.
